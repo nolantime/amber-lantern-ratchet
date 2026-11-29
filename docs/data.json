@@ -390,6 +390,10 @@
           {
             "date": "2026-11-29T07:19:43.369051+00:00",
             "price": 45.0
+          },
+          {
+            "date": "2026-11-29T20:27:56.155999+00:00",
+            "price": 45.0
           }
         ],
         "status": "ok",
@@ -778,10 +782,14 @@
           {
             "date": "2026-11-28T19:58:06.089900+00:00",
             "price": 12.09
+          },
+          {
+            "date": "2026-11-29T20:27:56.155999+00:00",
+            "price": 12.09
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Hand Tools",
@@ -1613,8 +1621,8 @@
             "price": 15.99
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Hand Tools",
@@ -2011,8 +2019,8 @@
             "price": 22.71
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Hand Tools",
@@ -2417,10 +2425,14 @@
           {
             "date": "2026-11-28T19:58:06.089900+00:00",
             "price": 22.95
+          },
+          {
+            "date": "2026-11-29T20:27:56.155999+00:00",
+            "price": 22.95
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Hand Tools",
@@ -3199,10 +3211,14 @@
           {
             "date": "2026-11-28T19:58:06.089900+00:00",
             "price": 16.11
+          },
+          {
+            "date": "2026-11-29T20:27:56.155999+00:00",
+            "price": 16.11
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Electrical",
@@ -3588,10 +3604,14 @@
           {
             "date": "2026-11-28T19:58:06.089900+00:00",
             "price": 21.97
+          },
+          {
+            "date": "2026-11-29T20:27:56.155999+00:00",
+            "price": 21.97
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Electrical",
@@ -5529,8 +5549,8 @@
             "price": 9.99
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       },
       "140-Pc ATC/ATO/APR/ATS Kit (Amazon)": {
         "url": "https://www.amazon.com/140-Standard-Blade-Fuses-Assortment/dp/B0CHY5XJ43",
@@ -5924,8 +5944,8 @@
             "price": 6.39
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Electrical",
@@ -6341,8 +6361,8 @@
             "price": 39.95
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Electrical",
@@ -6749,10 +6769,14 @@
           {
             "date": "2026-11-28T19:58:06.089900+00:00",
             "price": 41.99
+          },
+          {
+            "date": "2026-11-29T20:27:56.155999+00:00",
+            "price": 41.99
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       },
       "3M Scotch 700 (Amazon)": {
         "url": "https://www.amazon.com/Scotch-Electrical-Tape-4-Inch-66-Foot/dp/B001ULCB1O",
@@ -7510,10 +7534,14 @@
           {
             "date": "2026-11-28T19:58:06.089900+00:00",
             "price": 69.95
+          },
+          {
+            "date": "2026-11-29T20:27:56.155999+00:00",
+            "price": 62.96
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Ignition",
@@ -9490,8 +9518,8 @@
             "price": 23.92
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       },
       "Gorilla Tape Single Roll (Amazon)": {
         "url": "https://www.amazon.com/Gorilla-Tape-Black-Duct-1-88/dp/B01LYZS688",
@@ -10341,8 +10369,8 @@
             "price": 29.31
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Tire & Recovery",
@@ -10759,8 +10787,8 @@
             "price": 5.69
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       },
       "Victor Plug & Go (Amazon)": {
         "url": "https://www.amazon.com/Victor-22-5-60204-8-Plug-Tire-Repair/dp/B00CRCQFPS",
@@ -11158,8 +11186,8 @@
             "price": 29.97
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Tire & Recovery",
