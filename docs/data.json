@@ -400,8 +400,8 @@
             "price": 45.0
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Hand Tools",
@@ -796,8 +796,8 @@
             "price": 12.09
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Hand Tools",
@@ -1207,8 +1207,8 @@
             "price": 36.0
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Hand Tools",
@@ -1635,6 +1635,10 @@
           {
             "date": "2026-11-30T08:10:33.644962+00:00",
             "price": 15.99
+          },
+          {
+            "date": "2026-12-01T01:55:16.708475+00:00",
+            "price": 15.99
           }
         ],
         "status": "ok",
@@ -2039,8 +2043,8 @@
             "price": 22.71
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Hand Tools",
@@ -2453,6 +2457,10 @@
           {
             "date": "2026-11-30T08:10:33.644962+00:00",
             "price": 22.95
+          },
+          {
+            "date": "2026-12-01T01:55:16.708475+00:00",
+            "price": 22.95
           }
         ],
         "status": "ok",
@@ -2854,8 +2862,8 @@
             "price": 18.0
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Hand Tools",
@@ -3246,6 +3254,10 @@
           },
           {
             "date": "2026-11-30T08:10:33.644962+00:00",
+            "price": 16.11
+          },
+          {
+            "date": "2026-12-01T01:55:16.708475+00:00",
             "price": 16.11
           }
         ],
@@ -3646,8 +3658,8 @@
             "price": 21.97
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Electrical",
@@ -4027,8 +4039,8 @@
             "price": 8.59
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       },
       "Sopoby 1200-Pc Kit (Amazon)": {
         "url": "https://www.amazon.com/Electrical-Connectors-Sopoby-Insulated-Terminals/dp/B01GAESOWA",
@@ -4410,8 +4422,8 @@
             "price": 25.99
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Electrical",
@@ -4777,8 +4789,8 @@
             "price": 52.9
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Electrical",
@@ -5202,8 +5214,8 @@
             "price": 25.99
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       },
       "280-Pc Assortment (Amazon)": {
         "url": "https://www.amazon.com/Insulated-Wire-Electrical-Connectors-Assortment/dp/B08Q37ZKM8",
@@ -5602,6 +5614,10 @@
           },
           {
             "date": "2026-11-30T08:10:33.644962+00:00",
+            "price": 9.99
+          },
+          {
+            "date": "2026-12-01T01:55:16.708475+00:00",
             "price": 9.99
           }
         ],
@@ -6004,8 +6020,8 @@
             "price": 6.39
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Electrical",
@@ -6425,8 +6441,8 @@
             "price": 39.95
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Electrical",
@@ -6841,6 +6857,10 @@
           {
             "date": "2026-11-30T08:10:33.644962+00:00",
             "price": 41.99
+          },
+          {
+            "date": "2026-12-01T01:55:16.708475+00:00",
+            "price": 41.99
           }
         ],
         "status": "ok",
@@ -7218,8 +7238,8 @@
             "price": 7.14
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Electrical",
@@ -7616,8 +7636,8 @@
             "price": 62.96
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Ignition",
@@ -8045,6 +8065,10 @@
           {
             "date": "2026-11-30T08:10:33.644962+00:00",
             "price": 16.99
+          },
+          {
+            "date": "2026-12-01T01:55:16.708475+00:00",
+            "price": 16.99
           }
         ],
         "status": "ok",
@@ -8426,8 +8450,8 @@
             "price": 16.99
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Fuel",
@@ -8818,8 +8842,8 @@
             "price": 9.99
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       },
       "Cable Matters 200-Pc Assorted (Amazon)": {
         "url": "https://www.amazon.com/Cable-Matters-Assorted-Self-Locking-12-Inch/dp/B00L2LGMO4",
@@ -9209,8 +9233,8 @@
             "price": 7.99
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Consumables",
@@ -9614,8 +9638,8 @@
             "price": 23.92
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       },
       "Gorilla Tape Single Roll (Amazon)": {
         "url": "https://www.amazon.com/Gorilla-Tape-Black-Duct-1-88/dp/B01LYZS688",
@@ -10001,8 +10025,8 @@
             "price": 65.5
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Consumables",
@@ -10471,6 +10495,10 @@
           {
             "date": "2026-11-30T08:10:33.644962+00:00",
             "price": 29.31
+          },
+          {
+            "date": "2026-12-01T01:55:16.708475+00:00",
+            "price": 29.31
           }
         ],
         "status": "ok",
@@ -10895,8 +10923,8 @@
             "price": 5.69
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       },
       "Victor Plug & Go (Amazon)": {
         "url": "https://www.amazon.com/Victor-22-5-60204-8-Plug-Tire-Repair/dp/B00CRCQFPS",
@@ -11295,6 +11323,10 @@
           },
           {
             "date": "2026-11-30T08:10:33.644962+00:00",
+            "price": 29.97
+          },
+          {
+            "date": "2026-12-01T01:55:16.708475+00:00",
             "price": 29.97
           }
         ],
