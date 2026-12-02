@@ -1205,10 +1205,14 @@
           {
             "date": "2026-11-30T08:10:33.644962+00:00",
             "price": 36.0
+          },
+          {
+            "date": "2026-12-02T02:14:49.493343+00:00",
+            "price": 36.0
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Hand Tools",
@@ -1641,8 +1645,8 @@
             "price": 15.99
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Hand Tools",
@@ -2463,8 +2467,8 @@
             "price": 22.95
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Hand Tools",
@@ -3261,8 +3265,8 @@
             "price": 16.11
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Electrical",
@@ -5212,10 +5216,14 @@
           {
             "date": "2026-11-30T08:10:33.644962+00:00",
             "price": 25.99
+          },
+          {
+            "date": "2026-12-02T02:14:49.493343+00:00",
+            "price": 25.99
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       },
       "280-Pc Assortment (Amazon)": {
         "url": "https://www.amazon.com/Insulated-Wire-Electrical-Connectors-Assortment/dp/B08Q37ZKM8",
@@ -5618,6 +5626,10 @@
           },
           {
             "date": "2026-12-01T01:55:16.708475+00:00",
+            "price": 9.99
+          },
+          {
+            "date": "2026-12-02T02:14:49.493343+00:00",
             "price": 9.99
           }
         ],
@@ -6863,8 +6875,8 @@
             "price": 41.99
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       },
       "3M Scotch 700 (Amazon)": {
         "url": "https://www.amazon.com/Scotch-Electrical-Tape-4-Inch-66-Foot/dp/B001ULCB1O",
@@ -8068,6 +8080,10 @@
           },
           {
             "date": "2026-12-01T01:55:16.708475+00:00",
+            "price": 16.99
+          },
+          {
+            "date": "2026-12-02T02:14:49.493343+00:00",
             "price": 16.99
           }
         ],
@@ -9636,10 +9652,14 @@
           {
             "date": "2026-11-30T08:10:33.644962+00:00",
             "price": 23.92
+          },
+          {
+            "date": "2026-12-02T02:14:49.493343+00:00",
+            "price": 23.92
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       },
       "Gorilla Tape Single Roll (Amazon)": {
         "url": "https://www.amazon.com/Gorilla-Tape-Black-Duct-1-88/dp/B01LYZS688",
@@ -10023,10 +10043,14 @@
           {
             "date": "2026-11-30T08:10:33.644962+00:00",
             "price": 65.5
+          },
+          {
+            "date": "2026-12-02T02:14:49.493343+00:00",
+            "price": 74.79
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Consumables",
@@ -10501,8 +10525,8 @@
             "price": 29.31
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Tire & Recovery",
@@ -10921,10 +10945,14 @@
           {
             "date": "2026-11-30T08:10:33.644962+00:00",
             "price": 5.69
+          },
+          {
+            "date": "2026-12-02T02:14:49.493343+00:00",
+            "price": 5.99
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       },
       "Victor Plug & Go (Amazon)": {
         "url": "https://www.amazon.com/Victor-22-5-60204-8-Plug-Tire-Repair/dp/B00CRCQFPS",
@@ -11330,8 +11358,8 @@
             "price": 29.97
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Tire & Recovery",
