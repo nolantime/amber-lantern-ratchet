@@ -422,6 +422,10 @@
           {
             "date": "2026-12-08T01:55:59.485874+00:00",
             "price": 45.0
+          },
+          {
+            "date": "2026-12-08T18:14:54.659455+00:00",
+            "price": 45.0
           }
         ],
         "status": "ok",
@@ -1279,8 +1283,8 @@
             "price": 36.0
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Hand Tools",
@@ -2159,8 +2163,8 @@
             "price": 23.13
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Hand Tools",
@@ -2593,10 +2597,14 @@
           {
             "date": "2026-12-07T08:00:25.589944+00:00",
             "price": 22.95
+          },
+          {
+            "date": "2026-12-08T18:14:54.659455+00:00",
+            "price": 22.95
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Hand Tools",
@@ -3844,10 +3852,14 @@
           {
             "date": "2026-12-07T08:00:25.589944+00:00",
             "price": 21.97
+          },
+          {
+            "date": "2026-12-08T18:14:54.659455+00:00",
+            "price": 21.97
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Electrical",
@@ -4654,8 +4666,8 @@
             "price": 25.99
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Electrical",
@@ -5484,10 +5496,14 @@
           {
             "date": "2026-12-07T08:00:25.589944+00:00",
             "price": 25.99
+          },
+          {
+            "date": "2026-12-08T18:14:54.659455+00:00",
+            "price": 25.99
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       },
       "280-Pc Assortment (Amazon)": {
         "url": "https://www.amazon.com/Insulated-Wire-Electrical-Connectors-Assortment/dp/B08Q37ZKM8",
@@ -6336,8 +6352,8 @@
             "price": 7.99
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Electrical",
@@ -7614,8 +7630,8 @@
             "price": 6.96
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Electrical",
@@ -9296,10 +9312,14 @@
           {
             "date": "2026-12-07T08:00:25.589944+00:00",
             "price": 9.99
+          },
+          {
+            "date": "2026-12-08T18:14:54.659455+00:00",
+            "price": 9.99
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       },
       "Cable Matters 200-Pc Assorted (Amazon)": {
         "url": "https://www.amazon.com/Cable-Matters-Assorted-Self-Locking-12-Inch/dp/B00L2LGMO4",
@@ -10138,8 +10158,8 @@
             "price": 29.93
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       },
       "Gorilla Tape Single Roll (Amazon)": {
         "url": "https://www.amazon.com/Gorilla-Tape-Black-Duct-1-88/dp/B01LYZS688",
@@ -10546,6 +10566,10 @@
           },
           {
             "date": "2026-12-08T01:55:59.485874+00:00",
+            "price": 74.79
+          },
+          {
+            "date": "2026-12-08T18:14:54.659455+00:00",
             "price": 74.79
           }
         ],
