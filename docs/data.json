@@ -846,10 +846,14 @@
           {
             "date": "2026-12-07T08:00:25.589944+00:00",
             "price": 12.09
+          },
+          {
+            "date": "2026-12-11T09:12:36.052178+00:00",
+            "price": 12.09
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Hand Tools",
@@ -1289,10 +1293,14 @@
           {
             "date": "2026-12-09T03:45:15.197667+00:00",
             "price": 36.0
+          },
+          {
+            "date": "2026-12-11T09:12:36.052178+00:00",
+            "price": 36.0
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Hand Tools",
@@ -4287,8 +4295,8 @@
             "price": 8.99
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       },
       "Sopoby 1200-Pc Kit (Amazon)": {
         "url": "https://www.amazon.com/Electrical-Connectors-Sopoby-Insulated-Terminals/dp/B01GAESOWA",
@@ -6386,10 +6394,14 @@
           {
             "date": "2026-12-08T01:55:59.485874+00:00",
             "price": 7.99
+          },
+          {
+            "date": "2026-12-11T09:12:36.052178+00:00",
+            "price": 7.99
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Electrical",
@@ -7261,10 +7273,14 @@
           {
             "date": "2026-12-07T08:00:25.589944+00:00",
             "price": 42.77
+          },
+          {
+            "date": "2026-12-11T09:12:36.052178+00:00",
+            "price": 43.23
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       },
       "3M Scotch 700 (Amazon)": {
         "url": "https://www.amazon.com/Scotch-Electrical-Tape-4-Inch-66-Foot/dp/B001ULCB1O",
@@ -9358,8 +9374,8 @@
             "price": 9.99
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       },
       "Cable Matters 200-Pc Assorted (Amazon)": {
         "url": "https://www.amazon.com/Cable-Matters-Assorted-Self-Locking-12-Inch/dp/B00L2LGMO4",
@@ -9771,10 +9787,14 @@
           {
             "date": "2026-12-09T03:45:15.197667+00:00",
             "price": 9.99
+          },
+          {
+            "date": "2026-12-11T09:12:36.052178+00:00",
+            "price": 9.99
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Consumables",
@@ -11563,8 +11583,8 @@
             "price": 9.49
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       },
       "Victor Plug & Go (Amazon)": {
         "url": "https://www.amazon.com/Victor-22-5-60204-8-Plug-Tire-Repair/dp/B00CRCQFPS",
