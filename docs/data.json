@@ -450,10 +450,14 @@
           {
             "date": "2026-12-16T05:54:49.262824+00:00",
             "price": 45.0
+          },
+          {
+            "date": "2026-12-17T05:46:39.437604+00:00",
+            "price": 45.0
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Hand Tools",
