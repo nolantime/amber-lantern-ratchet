@@ -1481,10 +1481,14 @@
           {
             "date": "2026-12-20T21:31:59.380285+00:00",
             "price": 36.0
+          },
+          {
+            "date": "2026-12-21T15:04:40.918162+00:00",
+            "price": 36.0
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Hand Tools",
@@ -2005,8 +2009,8 @@
             "price": 15.99
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Hand Tools",
@@ -3011,8 +3015,8 @@
             "price": 22.95
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Hand Tools",
@@ -4448,10 +4452,14 @@
           {
             "date": "2026-12-20T21:31:59.380285+00:00",
             "price": 21.97
+          },
+          {
+            "date": "2026-12-21T15:04:40.918162+00:00",
+            "price": 21.97
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Electrical",
@@ -5388,10 +5396,14 @@
           {
             "date": "2026-12-20T21:31:59.380285+00:00",
             "price": 25.99
+          },
+          {
+            "date": "2026-12-21T15:04:40.918162+00:00",
+            "price": 25.99
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Electrical",
@@ -11273,8 +11285,8 @@
             "price": 8.49
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Consumables",
