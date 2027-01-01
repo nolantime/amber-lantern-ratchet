@@ -1741,10 +1741,14 @@
           {
             "date": "2026-12-31T06:11:59.444055+00:00",
             "price": 36.0
+          },
+          {
+            "date": "2027-01-01T06:46:01.709112+00:00",
+            "price": 36.0
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Hand Tools",
@@ -3531,8 +3535,8 @@
             "price": 22.95
           }
         ],
-        "status": "ok",
-        "error": null
+        "status": "not_found",
+        "error": "Could not locate a price on the page."
       }
     },
     "category": "Hand Tools",
@@ -5232,10 +5236,14 @@
           {
             "date": "2026-12-31T06:11:59.444055+00:00",
             "price": 21.97
+          },
+          {
+            "date": "2027-01-01T06:46:01.709112+00:00",
+            "price": 21.97
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Electrical",
@@ -10970,10 +10978,14 @@
           {
             "date": "2026-12-31T06:11:59.444055+00:00",
             "price": 62.96
+          },
+          {
+            "date": "2027-01-01T06:46:01.709112+00:00",
+            "price": 62.96
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       }
     },
     "category": "Ignition",
@@ -11581,10 +11593,14 @@
           {
             "date": "2026-12-31T06:11:59.444055+00:00",
             "price": 16.99
+          },
+          {
+            "date": "2027-01-01T06:46:01.709112+00:00",
+            "price": 16.99
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       },
       "Breeze 200-Pc Assortment (Amazon)": {
         "url": "https://www.amazon.com/Breeze-Assortment-Automotive-assortment-contains/dp/B009SD0IZM",
@@ -12696,10 +12712,14 @@
           {
             "date": "2026-12-31T14:26:45.297050+00:00",
             "price": 5.28
+          },
+          {
+            "date": "2027-01-01T06:46:01.709112+00:00",
+            "price": 5.28
           }
         ],
-        "status": "not_found",
-        "error": "Could not locate a price on the page."
+        "status": "ok",
+        "error": null
       },
       "Cable Matters 200-Pc Assorted (Amazon)": {
         "url": "https://www.amazon.com/Cable-Matters-Assorted-Self-Locking-12-Inch/dp/B00L2LGMO4",
